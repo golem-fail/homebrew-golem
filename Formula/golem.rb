@@ -21,6 +21,9 @@ class Golem < Formula
 
   def install
     bin.install "golem"
+    prefix.install "LICENSE", "LICENSES", "THIRD-PARTY-NOTICES.md"
+    (prefix/"companions").install "companions/LICENSE"
+    (prefix/"docs/licenses").install "docs/licenses/MIT-0.txt"
   end
 
   def caveats
