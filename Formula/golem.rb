@@ -13,9 +13,7 @@ class Golem < Formula
   url "https://github.com/golem-fail/golem/releases/download/v0.18.0/golem-0.18.0-aarch64-apple-darwin.tar.gz"
   version "0.18.0"
   sha256 "9c69f3b8329f1389c68695f5f6e123071418db4c6f6e9f5f29bdbf6709376973"
-  # FSL-1.1-Apache-2.0 is source-available (converts to Apache-2.0 after 2y) and
-  # is not an SPDX identifier, so it can't be represented as an SPDX license.
-  license :cannot_represent
+  license any_of: ["AGPL-3.0-only", "FSL-1.1-ALv2"]
 
   # Prebuilt binary ships for macOS arm64 only (see the distribution plan).
   depends_on arch: :arm64
