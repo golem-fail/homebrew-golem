@@ -10,9 +10,9 @@
 class Golem < Formula
   desc "Mobile UI testing framework"
   homepage "https://golem.fail"
-  url "https://github.com/golem-fail/golem/releases/download/v0.22.1/golem-0.22.1-aarch64-apple-darwin.tar.gz"
-  version "0.22.1"
-  sha256 "9965c6f12db250869fc224661854506708dea90587e2e2e68c42242b1ea83879"
+  url "https://github.com/golem-fail/golem/releases/download/v0.22.2/golem-0.22.2-aarch64-apple-darwin.tar.gz"
+  version "0.22.2"
+  sha256 "c98260709fd313b827d4e25bc9dc0c718e2a8a86bd272fb7e4940542e4a6853d"
   license any_of: ["AGPL-3.0-only", "FSL-1.1-ALv2"]
 
   # Prebuilt binary ships for macOS arm64 only (see the distribution plan).
